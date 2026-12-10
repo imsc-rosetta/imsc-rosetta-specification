@@ -30,9 +30,16 @@ This is because in 23.976, there is no drop frame timecode, and each frame of vi
 
 
 ## dates and times
-In the below, 'ISO Date' refers to the full UTC date and time YYYY-MM-DDTHH:MM:SS.SSSZ, e.g. 2019-11-14T00:55:31.820Z
+In the below, 'ISO Date' refers an ISO 8601 combined date and time, with
+optional fraction of a second, in UTC (designated by `'Z'` or `'+00:00'`).
 
-For simplicity, use the 'Z' timezone (UTC).
+Example:
+
+`2026-12-10T16:59:00+00:00`
+`2026-12-10T16:59:00Z`
+`2019-11-14T00:55:31.820Z`
+
+For simplicity, use the `'Z'` timezone (UTC).
 
 ### created date: Optional.  
 
